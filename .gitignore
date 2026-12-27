@@ -1,0 +1,18 @@
+__pycache__/
+.venv/
+venv/
+
+# propre à chaque PC
+camera_wifi.txt
+objets_ajoutes.npz
+
+# photos : chacun garde les siennes sur son PC
+dataset/
+test/
+
+# se recrée avec augmentation.py
+dataset_aug/
+
+# vidéos brutes, trop lourdes pour GitHub
+*.mov
+*.mp4
