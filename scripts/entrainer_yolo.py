@@ -1,4 +1,4 @@
-"""Entraîne YOLOv8n sur nos 6 objets, puis le teste.
+"""Entraîne YOLOv8n sur les objets de base_images, puis le teste.
 
 Utilisation (après preparer_base.py) :
     pip install ultralytics
@@ -17,7 +17,8 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.path.join(RACINE, "base_images")
 SORTIE = os.path.join(RACINE, "entrainement")
 DONNEES = os.path.join(SORTIE, "donnees")
-CLASSES = ["casque", "ecouteurs", "gourde", "manette", "souris", "thermos"]
+with open(os.path.join(BASE, "annotations.csv"), encoding="utf-8") as _f:
+    CLASSES = sorted({r["classe"] for r in csv.DictReader(_f)})      # casque, ecouteurs, gourde...
 TAILLE = 320            # même taille d'image que le prototype temps réel
 EPOQUES = 60
 

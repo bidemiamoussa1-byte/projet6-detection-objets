@@ -19,3 +19,7 @@ dataset_aug/
 
 # se recrée avec scripts/entrainer_yolo.py
 entrainement/donnees/
+
+# planches de tri et anciennes sélections (scripts/choisir_images.py)
+planches/
+scripts/selection_ancienne.json

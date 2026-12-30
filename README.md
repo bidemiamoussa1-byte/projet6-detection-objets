@@ -7,8 +7,9 @@ L'application reconnaît 6 objets sur une image ou devant une caméra : **casque
 ## Par où commencer
 
 1. Lire **[GUIDE_DU_PROJET.docx](GUIDE_DU_PROJET.docx)** : il explique tout pas à pas, sans supposer que vous connaissez GitHub.
-2. Lire **[le rapport en PDF](rapport/rapport_projet6.pdf)** ou [en Word](rapport/rapport_projet6.docx).
-3. Essayer l'application (ci-dessous).
+2. Pour comprendre comment tout a été fait et le refaire chez soi avec ses propres objets : **[TUTORIEL_REFAIRE_LE_PROJET.docx](TUTORIEL_REFAIRE_LE_PROJET.docx)**, écrit pour les débutants.
+3. Lire **[le rapport en PDF](rapport/rapport_projet6.pdf)** ou [en Word](rapport/rapport_projet6.docx).
+4. Essayer l'application (ci-dessous).
 
 ## Lancer l'application (Windows)
 
@@ -28,10 +29,11 @@ python application/app.py
 | Dossier ou fichier | Contenu |
 |---|---|
 | `GUIDE_DU_PROJET.docx` | Guide du groupe et liste des tâches |
+| `TUTORIEL_REFAIRE_LE_PROJET.docx` | Refaire tout le projet, étape par étape |
 | `rapport/` | Rapport (Word et PDF) et ses figures |
 | `application/` | Application : `app.py` (fenêtre), `detecteur.py` (détection), `modeles/` (réseaux entraînés) |
 | `base_images/` | 348 images : `brutes`, `fond_noir`, `masques`, et les cadres dans `annotations.csv` |
-| `scripts/` | `preparer_base.py` (images et fond noir), `entrainer_yolo.py` (entraînement), `evaluer.py` (mesures) |
+| `scripts/` | `choisir_images.py` (tri des images des vidéos), `preparer_base.py` (images et fond noir), `entrainer_yolo.py` (entraînement), `evaluer.py` (mesures) |
 | `entrainement/` | Courbes, matrices de confusion, scores et modèle entraîné |
 
 ## Résultats sur les 42 images de test
@@ -63,7 +65,7 @@ python scripts/entrainer_yolo.py
 python scripts/evaluer.py
 ```
 
-`entrainer_yolo.py` remplace les résultats du dossier `entrainement/`. L'application continue d'utiliser `application/modeles/nos_objets.onnx`.
+`entrainer_yolo.py` remplace les résultats du dossier `entrainement/`. `evaluer.py` installe ensuite le nouveau modèle dans l'application (`application/modeles/nos_objets.onnx`). Travaillez dans une copie du projet pour ne pas perdre le modèle actuel.
 
 `preparer_base.py` a besoin des 7 vidéos d'origine. Elles ne sont pas dans le dépôt : il faut les demander au membre qui les a filmées.
 

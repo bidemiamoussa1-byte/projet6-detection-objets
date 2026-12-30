@@ -1,6 +1,8 @@
 """Mesures du rapport : robustesse, vitesse, few-shot. À lancer après entrainer_yolo.py.
 
     python scripts/evaluer.py          (résultats : entrainement/mesures.json)
+
+Installe aussi le modèle entraîné dans l'application (application/modeles/nos_objets.onnx).
 """
 import csv, glob, json, os, random, shutil, sys, time
 import cv2
@@ -81,9 +83,9 @@ def robustesse(modele, tests):
 
 # ---------- 2. vitesse ----------
 def vitesse(modele_pt, d):
-    cap = cv2.VideoCapture(os.path.join(RACINE, "vidéo objet", "Souris.mp4"))
-    images = [cap.read()[1] for _ in range(40 if ESSAI else 200)]
-    cap.release()
+    # images de la base, lues à l'avance : on ne mesure que le calcul du réseau
+    fichiers = sorted(glob.glob(os.path.join(BASE, "brutes", "*", "*", "*.jpg")))[:40 if ESSAI else 200]
+    images = [D.lire_image(x) for x in fichiers]
 
     def fps(f):
         for i in images[:10]:
