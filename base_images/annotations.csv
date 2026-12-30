@@ -1,0 +1,349 @@
+nom,classe,groupe,video,image_video,x1,y1,x2,y2,largeur,hauteur
+gourde_0000,gourde,entrainement,Gourde.mp4,0,62,32,276,323,360,640
+gourde_0029,gourde,entrainement,Gourde.mp4,29,89,0,360,309,360,640
+gourde_0053,gourde,entrainement,Gourde.mp4,53,91,75,346,372,360,640
+gourde_0059,gourde,entrainement,Gourde.mp4,59,103,67,360,370,360,640
+gourde_0073,gourde,entrainement,Gourde.mp4,73,117,0,360,312,360,640
+gourde_0079,gourde,entrainement,Gourde.mp4,79,108,34,360,317,360,640
+gourde_0108,gourde,entrainement,Gourde.mp4,108,100,0,360,323,360,640
+gourde_0116,gourde,entrainement,Gourde.mp4,116,75,15,343,379,360,640
+gourde_0131,gourde,validation,Gourde.mp4,131,41,176,301,458,360,640
+gourde_0142,gourde,validation,Gourde.mp4,142,97,99,360,444,360,640
+gourde_0231,gourde,validation,Gourde.mp4,231,65,45,268,331,360,640
+gourde_0237,gourde,validation,Gourde.mp4,237,40,54,228,340,360,640
+gourde_0247,gourde,entrainement,Gourde.mp4,247,44,41,214,314,360,640
+gourde_0254,gourde,entrainement,Gourde.mp4,254,52,7,217,286,360,640
+gourde_0277,gourde,entrainement,Gourde.mp4,277,84,37,276,308,360,640
+gourde_0285,gourde,entrainement,Gourde.mp4,285,99,63,304,341,360,640
+gourde_0300,gourde,entrainement,Gourde.mp4,300,128,137,341,415,360,640
+gourde_0306,gourde,entrainement,Gourde.mp4,306,126,134,347,405,360,640
+gourde_0316,gourde,entrainement,Gourde.mp4,316,123,125,340,391,360,640
+gourde_0334,gourde,entrainement,Gourde.mp4,334,86,149,316,377,360,640
+gourde_0357,gourde,test,Gourde.mp4,357,71,138,298,369,360,640
+gourde_0430,gourde,test,Gourde.mp4,430,0,166,211,380,360,640
+gourde_0444,gourde,test,Gourde.mp4,444,33,107,266,332,360,640
+gourde_0493,gourde,test,Gourde.mp4,493,47,139,223,364,360,640
+gourde_0499,gourde,entrainement,Gourde.mp4,499,71,159,238,384,360,640
+gourde_0535,gourde,entrainement,Gourde.mp4,535,79,316,320,495,360,640
+gourde_0544,gourde,entrainement,Gourde.mp4,544,90,301,347,469,360,640
+gourde_0570,gourde,entrainement,Gourde.mp4,570,102,206,338,385,360,640
+gourde_0575,gourde,entrainement,Gourde.mp4,575,76,199,299,392,360,640
+gourde_0593,gourde,entrainement,Gourde.mp4,593,23,229,185,423,360,640
+gourde_0732,gourde,entrainement,Gourde.mp4,732,31,69,241,384,360,640
+gourde_0738,gourde,entrainement,Gourde.mp4,738,28,89,219,373,360,640
+gourde_0756,gourde,entrainement,Gourde.mp4,756,102,98,283,358,360,640
+gourde_0762,gourde,entrainement,Gourde.mp4,762,88,141,275,382,360,640
+gourde_0782,gourde,entrainement,Gourde.mp4,782,80,202,360,413,360,640
+gourde_0798,gourde,entrainement,Gourde.mp4,798,119,136,360,333,360,640
+gourde_0806,gourde,validation,Gourde.mp4,806,127,122,360,318,360,640
+gourde_0809,gourde,validation,Gourde.mp4,809,123,130,343,321,360,640
+gourde_0861,gourde,validation,Gourde.mp4,861,93,140,265,337,360,640
+gourde_0879,gourde,validation,Gourde.mp4,879,126,187,272,392,360,640
+gourde_0888,gourde,entrainement,Gourde.mp4,888,78,191,227,360,360,640
+gourde_0900,gourde,entrainement,Gourde.mp4,900,93,239,278,435,360,640
+gourde_0913,gourde,entrainement,Gourde.mp4,913,77,289,314,546,360,640
+gourde_0928,gourde,entrainement,Gourde.mp4,928,48,267,299,540,360,640
+gourde_1131,gourde,entrainement,Gourde.mp4,1131,44,160,328,380,360,640
+gourde_1138,gourde,entrainement,Gourde.mp4,1138,50,178,352,396,360,640
+gourde_1149,gourde,entrainement,Gourde.mp4,1149,60,184,353,402,360,640
+gourde_1200,gourde,entrainement,Gourde.mp4,1200,89,270,317,447,360,640
+gourde_1207,gourde,test,Gourde.mp4,1207,74,274,280,449,360,640
+gourde_1214,gourde,test,Gourde.mp4,1214,106,273,302,455,360,640
+gourde_1443,gourde,test,Gourde.mp4,1443,81,88,334,271,360,640
+gourde_1451,gourde,test,Gourde.mp4,1451,68,98,318,268,360,640
+gourde_1452,gourde,entrainement,Gourde.mp4,1452,66,98,317,265,360,640
+gourde_1654,gourde,entrainement,Gourde.mp4,1654,82,140,306,313,360,640
+gourde_1663,gourde,entrainement,Gourde.mp4,1663,69,172,288,345,360,640
+gourde_1667,gourde,entrainement,Gourde.mp4,1667,67,168,294,350,360,640
+gourde_1709,gourde,entrainement,Gourde.mp4,1709,0,201,360,620,360,640
+gourde_1775,gourde,entrainement,Gourde.mp4,1775,35,14,360,504,360,640
+gourde_1781,gourde,entrainement,Gourde.mp4,1781,63,39,360,503,360,640
+gourde_1785,gourde,entrainement,Gourde.mp4,1785,74,39,360,523,360,640
+souris_0000,souris,entrainement,Souris.mp4,0,145,206,259,404,360,640
+souris_0041,souris,entrainement,Souris.mp4,41,175,170,292,383,360,640
+souris_0050,souris,entrainement,Souris.mp4,50,190,172,308,392,360,640
+souris_0118,souris,entrainement,Souris.mp4,118,133,134,276,431,360,640
+souris_0141,souris,entrainement,Souris.mp4,141,144,182,285,435,360,640
+souris_0169,souris,entrainement,Souris.mp4,169,126,170,337,521,360,640
+souris_0197,souris,entrainement,Souris.mp4,197,23,61,259,459,360,640
+souris_0202,souris,entrainement,Souris.mp4,202,28,161,307,452,360,640
+souris_0232,souris,validation,Souris.mp4,232,0,50,238,316,360,640
+souris_0267,souris,validation,Souris.mp4,267,88,130,288,254,360,640
+souris_0273,souris,validation,Souris.mp4,273,95,124,297,245,360,640
+souris_0300,souris,validation,Souris.mp4,300,155,211,358,333,360,640
+souris_0330,souris,entrainement,Souris.mp4,330,174,282,360,430,360,640
+souris_0388,souris,entrainement,Souris.mp4,388,10,254,207,365,360,640
+souris_0395,souris,entrainement,Souris.mp4,395,3,275,207,393,360,640
+souris_0426,souris,entrainement,Souris.mp4,426,29,216,193,325,360,640
+souris_0488,souris,entrainement,Souris.mp4,488,20,56,133,183,360,640
+souris_0510,souris,entrainement,Souris.mp4,510,34,48,133,169,360,640
+souris_0540,souris,entrainement,Souris.mp4,540,109,122,220,276,360,640
+souris_0567,souris,entrainement,Souris.mp4,567,89,116,255,404,360,640
+souris_0591,souris,test,Souris.mp4,591,116,104,317,396,360,640
+souris_0595,souris,test,Souris.mp4,595,114,105,320,404,360,640
+souris_0740,souris,test,Souris.mp4,740,44,164,143,311,360,640
+souris_0814,souris,test,Souris.mp4,814,124,157,230,339,360,640
+souris_0818,souris,entrainement,Souris.mp4,818,132,161,240,340,360,640
+souris_0862,souris,entrainement,Souris.mp4,862,56,111,277,571,360,640
+souris_0888,souris,entrainement,Souris.mp4,888,43,65,301,640,360,640
+souris_0889,souris,entrainement,Souris.mp4,889,42,66,299,640,360,640
+souris_0914,souris,entrainement,Souris.mp4,914,98,118,247,383,360,640
+souris_0951,souris,entrainement,Souris.mp4,951,102,154,201,334,360,640
+souris_0977,souris,entrainement,Souris.mp4,977,57,131,191,300,360,640
+souris_1006,souris,entrainement,Souris.mp4,1006,64,157,229,310,360,640
+souris_1014,souris,entrainement,Souris.mp4,1014,80,149,255,296,360,640
+souris_1048,souris,entrainement,Souris.mp4,1048,43,67,266,209,360,640
+souris_1134,souris,entrainement,Souris.mp4,1134,0,110,254,297,360,640
+souris_1137,souris,entrainement,Souris.mp4,1137,0,113,252,301,360,640
+souris_1164,souris,validation,Souris.mp4,1164,102,163,360,367,360,640
+souris_1248,souris,validation,Souris.mp4,1248,113,144,360,381,360,640
+souris_1281,souris,validation,Souris.mp4,1281,189,151,342,296,360,640
+souris_1284,souris,validation,Souris.mp4,1284,178,142,336,288,360,640
+souris_1308,souris,entrainement,Souris.mp4,1308,209,239,360,399,360,640
+souris_1348,souris,entrainement,Souris.mp4,1348,183,152,312,358,360,640
+souris_1372,souris,entrainement,Souris.mp4,1372,211,126,335,319,360,640
+souris_1382,souris,entrainement,Souris.mp4,1382,195,137,324,326,360,640
+souris_1409,souris,entrainement,Souris.mp4,1409,165,250,300,447,360,640
+souris_1778,souris,entrainement,Souris.mp4,1778,0,139,296,243,360,640
+souris_1810,souris,entrainement,Souris.mp4,1810,127,155,356,243,360,640
+souris_1883,souris,entrainement,Souris.mp4,1883,1,222,282,346,360,640
+souris_1971,souris,test,Souris.mp4,1971,0,337,201,417,360,640
+ecouteurs_0000,ecouteurs,entrainement,airprod.mp4,0,326,108,398,202,640,360
+ecouteurs_0021,ecouteurs,entrainement,airprod.mp4,21,307,115,385,216,640,360
+ecouteurs_0058,ecouteurs,entrainement,airprod.mp4,58,210,97,311,230,640,360
+ecouteurs_0066,ecouteurs,entrainement,airprod.mp4,66,200,109,307,250,640,360
+ecouteurs_0101,ecouteurs,entrainement,airprod.mp4,101,108,127,239,297,640,360
+ecouteurs_0103,ecouteurs,entrainement,airprod.mp4,103,115,129,246,296,640,360
+ecouteurs_0140,ecouteurs,entrainement,airprod.mp4,140,316,131,424,264,640,360
+ecouteurs_0148,ecouteurs,entrainement,airprod.mp4,148,322,136,438,272,640,360
+ecouteurs_0168,ecouteurs,validation,airprod.mp4,168,356,101,501,248,640,360
+ecouteurs_0203,ecouteurs,validation,airprod.mp4,203,417,80,575,233,640,360
+ecouteurs_0207,ecouteurs,validation,airprod.mp4,207,416,82,567,234,640,360
+ecouteurs_0234,ecouteurs,validation,airprod.mp4,234,378,192,484,319,640,360
+ecouteurs_0246,ecouteurs,entrainement,airprod.mp4,246,332,208,432,324,640,360
+ecouteurs_0269,ecouteurs,entrainement,airprod.mp4,269,276,197,381,312,640,360
+ecouteurs_0300,ecouteurs,entrainement,airprod.mp4,300,188,139,314,297,640,360
+ecouteurs_0312,ecouteurs,entrainement,airprod.mp4,312,166,118,302,296,640,360
+ecouteurs_0329,ecouteurs,entrainement,airprod.mp4,329,212,102,338,269,640,360
+ecouteurs_0358,ecouteurs,entrainement,airprod.mp4,358,222,128,329,269,640,360
+ecouteurs_0389,ecouteurs,entrainement,airprod.mp4,389,221,97,327,218,640,360
+ecouteurs_0390,ecouteurs,entrainement,airprod.mp4,390,221,94,328,216,640,360
+ecouteurs_0656,ecouteurs,test,airprod.mp4,656,123,48,291,200,640,360
+ecouteurs_0677,ecouteurs,test,airprod.mp4,677,146,74,317,159,640,360
+ecouteurs_0715,ecouteurs,test,airprod.mp4,715,266,172,448,296,640,360
+ecouteurs_0737,ecouteurs,test,airprod.mp4,737,311,200,543,360,640,360
+ecouteurs_0745,ecouteurs,entrainement,airprod.mp4,745,322,187,563,352,640,360
+ecouteurs_0760,ecouteurs,entrainement,airprod.mp4,760,313,144,536,296,640,360
+ecouteurs_0782,ecouteurs,entrainement,airprod.mp4,782,287,105,488,229,640,360
+ecouteurs_0799,ecouteurs,entrainement,airprod.mp4,799,252,154,442,253,640,360
+ecouteurs_0836,ecouteurs,entrainement,airprod.mp4,836,240,46,449,179,640,360
+ecouteurs_0846,ecouteurs,entrainement,airprod.mp4,846,237,6,461,153,640,360
+ecouteurs_0871,ecouteurs,entrainement,airprod.mp4,871,206,14,454,179,640,360
+ecouteurs_0883,ecouteurs,entrainement,airprod.mp4,883,202,17,461,188,640,360
+ecouteurs_0919,ecouteurs,entrainement,airprod.mp4,919,136,144,369,252,640,360
+ecouteurs_0941,ecouteurs,entrainement,airprod.mp4,941,196,141,379,249,640,360
+ecouteurs_0960,ecouteurs,entrainement,airprod.mp4,960,245,118,425,237,640,360
+ecouteurs_0969,ecouteurs,entrainement,airprod.mp4,969,241,120,423,242,640,360
+ecouteurs_0992,ecouteurs,validation,airprod.mp4,992,150,172,348,318,640,360
+ecouteurs_1167,ecouteurs,validation,airprod.mp4,1167,266,142,449,297,640,360
+ecouteurs_1168,ecouteurs,validation,airprod.mp4,1168,266,144,449,299,640,360
+ecouteurs_1200,ecouteurs,validation,airprod.mp4,1200,252,68,489,283,640,360
+ecouteurs_1209,ecouteurs,entrainement,airprod.mp4,1209,255,99,480,305,640,360
+ecouteurs_1234,ecouteurs,entrainement,airprod.mp4,1234,362,75,554,248,640,360
+ecouteurs_1257,ecouteurs,entrainement,airprod.mp4,1257,331,0,513,158,640,360
+ecouteurs_1369,ecouteurs,entrainement,airprod.mp4,1369,218,151,386,305,640,360
+ecouteurs_1376,ecouteurs,entrainement,airprod.mp4,1376,239,154,407,311,640,360
+ecouteurs_1412,ecouteurs,entrainement,airprod.mp4,1412,237,152,392,290,640,360
+ecouteurs_1431,ecouteurs,entrainement,airprod.mp4,1431,282,115,433,239,640,360
+ecouteurs_1435,ecouteurs,entrainement,airprod.mp4,1435,278,111,432,233,640,360
+ecouteurs_1474,ecouteurs,test,airprod.mp4,1474,221,162,407,278,640,360
+ecouteurs_1475,ecouteurs,test,airprod.mp4,1475,223,162,408,278,640,360
+ecouteurs_1500,ecouteurs,test,airprod.mp4,1500,310,85,461,204,640,360
+ecouteurs_1525,ecouteurs,test,airprod.mp4,1525,411,107,522,195,640,360
+ecouteurs_1554,ecouteurs,entrainement,airprod.mp4,1554,337,163,441,248,640,360
+ecouteurs_1617,ecouteurs,entrainement,airprod.mp4,1617,315,168,439,302,640,360
+ecouteurs_1619,ecouteurs,entrainement,airprod.mp4,1619,314,168,434,298,640,360
+casque1_0001,casque,entrainement,casque 1.mp4,1,91,51,347,311,360,640
+casque1_0024,casque,entrainement,casque 1.mp4,24,109,19,360,314,360,640
+casque1_0116,casque,entrainement,casque 1.mp4,116,135,0,360,280,360,640
+casque1_0147,casque,entrainement,casque 1.mp4,147,114,38,310,266,360,640
+casque1_0202,casque,entrainement,casque 1.mp4,202,41,110,306,386,360,640
+casque1_0210,casque,entrainement,casque 1.mp4,210,60,110,334,403,360,640
+casque1_0311,casque,entrainement,casque 1.mp4,311,0,188,360,587,360,640
+casque1_0338,casque,entrainement,casque 1.mp4,338,0,144,222,500,360,640
+casque1_0382,casque,validation,casque 1.mp4,382,0,34,246,486,360,640
+casque1_0439,casque,validation,casque 1.mp4,439,0,171,254,573,360,640
+casque1_0440,casque,validation,casque 1.mp4,440,0,172,256,573,360,640
+casque1_0464,casque,validation,casque 1.mp4,464,60,132,360,452,360,640
+casque1_0497,casque,entrainement,casque 1.mp4,497,101,105,335,308,360,640
+casque1_0530,casque,entrainement,casque 1.mp4,530,64,102,272,273,360,640
+casque1_0534,casque,entrainement,casque 1.mp4,534,72,107,276,281,360,640
+casque1_0555,casque,entrainement,casque 1.mp4,555,102,77,307,268,360,640
+casque1_0738,casque,entrainement,casque 1.mp4,738,48,88,350,431,360,640
+casque1_0742,casque,entrainement,casque 1.mp4,742,0,88,340,425,360,640
+casque1_0806,casque,entrainement,casque 1.mp4,806,152,208,360,640,360,640
+casque1_0855,casque,entrainement,casque 1.mp4,855,12,78,247,440,360,640
+casque1_0867,casque,test,casque 1.mp4,867,27,0,281,364,360,640
+casque1_0940,casque,test,casque 1.mp4,940,0,170,243,600,360,640
+casque1_0992,casque,test,casque 1.mp4,992,0,0,228,302,360,640
+casque1_1012,casque,test,casque 1.mp4,1012,77,0,283,226,360,640
+casque1_1023,casque,entrainement,casque 1.mp4,1023,27,0,222,222,360,640
+casque1_1156,casque,entrainement,casque 1.mp4,1156,102,71,360,306,360,640
+casque1_1165,casque,entrainement,casque 1.mp4,1165,56,43,343,283,360,640
+casque1_1199,casque,entrainement,casque 1.mp4,1199,0,257,355,608,360,640
+casque1_1219,casque,entrainement,casque 1.mp4,1219,0,212,306,626,360,640
+casque1_1261,casque,entrainement,casque 1.mp4,1261,0,118,256,428,360,640
+casque1_1286,casque,entrainement,casque 1.mp4,1286,0,246,292,579,360,640
+casque1_1500,casque,entrainement,casque 1.mp4,1500,135,89,360,275,360,640
+casque1_1511,casque,entrainement,casque 1.mp4,1511,146,70,360,261,360,640
+casque1_1527,casque,entrainement,casque 1.mp4,1527,85,96,298,286,360,640
+casque1_1657,casque,entrainement,casque 1.mp4,1657,10,156,325,388,360,640
+casque1_1684,casque,entrainement,casque 1.mp4,1684,0,89,279,329,360,640
+casque1_1712,casque,validation,casque 1.mp4,1712,0,96,270,341,360,640
+casque1_1744,casque,validation,casque 1.mp4,1744,60,152,324,372,360,640
+casque1_1809,casque,validation,casque 1.mp4,1809,167,144,360,363,360,640
+casque1_1837,casque,validation,casque 1.mp4,1837,38,174,281,397,360,640
+casque2_0000,casque,entrainement,casque 2.mp4,0,45,74,360,364,360,640
+casque2_0023,casque,entrainement,casque 2.mp4,23,52,44,360,323,360,640
+casque2_0045,casque,entrainement,casque 2.mp4,45,93,7,360,249,360,640
+casque2_0131,casque,entrainement,casque 2.mp4,131,0,138,217,389,360,640
+casque2_0189,casque,entrainement,casque 2.mp4,189,55,139,360,510,360,640
+casque2_0220,casque,entrainement,casque 2.mp4,220,75,40,360,383,360,640
+casque2_0244,casque,entrainement,casque 2.mp4,244,84,8,360,349,360,640
+casque2_0284,casque,entrainement,casque 2.mp4,284,88,30,340,330,360,640
+casque2_0300,casque,validation,casque 2.mp4,300,79,68,320,346,360,640
+casque2_0331,casque,validation,casque 2.mp4,331,80,41,360,373,360,640
+casque2_0462,casque,validation,casque 2.mp4,462,92,128,317,325,360,640
+casque2_0468,casque,validation,casque 2.mp4,468,66,133,296,336,360,640
+casque2_0771,casque,entrainement,casque 2.mp4,771,0,165,276,568,360,640
+casque2_0791,casque,entrainement,casque 2.mp4,791,0,83,260,380,360,640
+casque2_0808,casque,entrainement,casque 2.mp4,808,74,75,295,332,360,640
+casque2_0837,casque,entrainement,casque 2.mp4,837,160,164,360,433,360,640
+casque2_0859,casque,entrainement,casque 2.mp4,859,142,176,336,453,360,640
+casque2_0866,casque,entrainement,casque 2.mp4,866,139,170,344,457,360,640
+casque2_0897,casque,entrainement,casque 2.mp4,897,0,102,277,482,360,640
+casque2_0914,casque,entrainement,casque 2.mp4,914,25,123,353,511,360,640
+casque2_0943,casque,test,casque 2.mp4,943,30,110,300,420,360,640
+casque2_0959,casque,test,casque 2.mp4,959,0,138,243,429,360,640
+casque2_0985,casque,test,casque 2.mp4,985,6,245,298,535,360,640
+casque2_1009,casque,test,casque 2.mp4,1009,15,230,334,528,360,640
+casque2_1028,casque,entrainement,casque 2.mp4,1028,0,222,281,523,360,640
+casque2_1037,casque,entrainement,casque 2.mp4,1037,0,235,271,499,360,640
+casque2_1143,casque,entrainement,casque 2.mp4,1143,0,214,271,429,360,640
+casque2_1210,casque,entrainement,casque 2.mp4,1210,0,20,301,288,360,640
+casque2_1451,casque,entrainement,casque 2.mp4,1451,11,388,360,640,360,640
+casque2_1521,casque,entrainement,casque 2.mp4,1521,0,18,274,233,360,640
+casque2_1543,casque,entrainement,casque 2.mp4,1543,0,50,204,214,360,640
+casque2_1547,casque,entrainement,casque 2.mp4,1547,9,61,207,219,360,640
+casque2_1584,casque,entrainement,casque 2.mp4,1584,22,159,211,311,360,640
+casque2_1592,casque,entrainement,casque 2.mp4,1592,40,206,228,346,360,640
+casque2_1610,casque,entrainement,casque 2.mp4,1610,21,223,249,384,360,640
+casque2_1671,casque,entrainement,casque 2.mp4,1671,45,333,234,522,360,640
+casque2_1697,casque,validation,casque 2.mp4,1697,142,237,336,367,360,640
+casque2_1712,casque,validation,casque 2.mp4,1712,137,182,337,314,360,640
+casque2_1721,casque,validation,casque 2.mp4,1721,109,187,307,315,360,640
+casque2_1747,casque,validation,casque 2.mp4,1747,24,191,258,337,360,640
+manette_0000,manette,entrainement,malet.mp4,0,39,178,290,336,360,640
+manette_0014,manette,entrainement,malet.mp4,14,16,252,295,476,360,640
+manette_0020,manette,entrainement,malet.mp4,20,10,246,317,504,360,640
+manette_0021,manette,entrainement,malet.mp4,21,8,244,316,506,360,640
+manette_0028,manette,entrainement,malet.mp4,28,4,227,338,513,360,640
+manette_0035,manette,entrainement,malet.mp4,35,19,206,340,492,360,640
+manette_0061,manette,entrainement,malet.mp4,61,79,128,360,402,360,640
+manette_0093,manette,entrainement,malet.mp4,93,0,212,287,408,360,640
+manette_0116,manette,validation,malet.mp4,116,0,180,325,436,360,640
+manette_0121,manette,validation,malet.mp4,121,0,160,331,421,360,640
+manette_0131,manette,validation,malet.mp4,131,0,143,239,391,360,640
+manette_0139,manette,validation,malet.mp4,139,0,130,269,352,360,640
+manette_0251,manette,entrainement,malet.mp4,251,30,94,269,383,360,640
+manette_0261,manette,entrainement,malet.mp4,261,83,135,328,408,360,640
+manette_0282,manette,entrainement,malet.mp4,282,122,178,354,372,360,640
+manette_0300,manette,entrainement,malet.mp4,300,129,106,331,317,360,640
+manette_0302,manette,entrainement,malet.mp4,302,135,108,332,323,360,640
+manette_0470,manette,entrainement,malet.mp4,470,80,191,360,362,360,640
+manette_0477,manette,entrainement,malet.mp4,477,88,183,360,366,360,640
+manette_0483,manette,entrainement,malet.mp4,483,81,181,360,375,360,640
+manette_0490,manette,test,malet.mp4,490,64,167,352,387,360,640
+manette_0498,manette,test,malet.mp4,498,69,147,360,392,360,640
+manette_0512,manette,test,malet.mp4,512,109,121,360,381,360,640
+manette_0519,manette,test,malet.mp4,519,106,101,360,372,360,640
+manette_0523,manette,entrainement,malet.mp4,523,94,94,360,381,360,640
+manette_0537,manette,entrainement,malet.mp4,537,60,160,338,507,360,640
+manette_0544,manette,entrainement,malet.mp4,544,9,107,360,507,360,640
+manette_0562,manette,entrainement,malet.mp4,562,0,233,284,483,360,640
+manette_0564,manette,entrainement,malet.mp4,564,0,235,273,468,360,640
+manette_0570,manette,entrainement,malet.mp4,570,0,228,249,468,360,640
+manette_0578,manette,entrainement,malet.mp4,578,0,220,251,466,360,640
+manette_0584,manette,entrainement,malet.mp4,584,0,222,268,462,360,640
+manette_0601,manette,entrainement,malet.mp4,601,0,203,334,486,360,640
+manette_0703,manette,entrainement,malet.mp4,703,0,216,333,453,360,640
+manette_1008,manette,entrainement,malet.mp4,1008,0,169,360,311,360,640
+manette_1015,manette,entrainement,malet.mp4,1015,0,147,345,328,360,640
+manette_1021,manette,validation,malet.mp4,1021,0,165,314,360,360,640
+manette_1025,manette,validation,malet.mp4,1025,0,180,317,378,360,640
+manette_1033,manette,validation,malet.mp4,1033,35,159,338,375,360,640
+manette_1043,manette,validation,malet.mp4,1043,26,125,297,347,360,640
+manette_1045,manette,entrainement,malet.mp4,1045,22,128,288,349,360,640
+manette_1055,manette,entrainement,malet.mp4,1055,0,98,237,340,360,640
+manette_1064,manette,entrainement,malet.mp4,1064,0,105,210,346,360,640
+manette_1070,manette,entrainement,malet.mp4,1070,0,91,193,340,360,640
+manette_1078,manette,entrainement,malet.mp4,1078,20,76,194,354,360,640
+manette_1084,manette,entrainement,malet.mp4,1084,52,56,215,346,360,640
+manette_1098,manette,entrainement,malet.mp4,1098,54,73,255,367,360,640
+manette_1107,manette,entrainement,malet.mp4,1107,47,27,275,336,360,640
+manette_1183,manette,test,malet.mp4,1183,50,0,360,414,360,640
+manette_1186,manette,test,malet.mp4,1186,70,0,360,427,360,640
+manette_1192,manette,test,malet.mp4,1192,45,16,353,462,360,640
+manette_1470,manette,test,malet.mp4,1470,48,88,260,541,360,640
+manette_1478,manette,entrainement,malet.mp4,1478,0,113,196,556,360,640
+manette_1597,manette,entrainement,malet.mp4,1597,0,14,277,256,360,640
+manette_1604,manette,entrainement,malet.mp4,1604,39,61,275,268,360,640
+thermos_0000,thermos,entrainement,thermous.mp4,0,104,213,248,397,360,640
+thermos_0014,thermos,entrainement,thermous.mp4,14,92,215,238,401,360,640
+thermos_0032,thermos,entrainement,thermous.mp4,32,113,169,360,372,360,640
+thermos_0082,thermos,entrainement,thermous.mp4,82,116,190,358,410,360,640
+thermos_0108,thermos,entrainement,thermous.mp4,108,81,197,274,422,360,640
+thermos_0111,thermos,entrainement,thermous.mp4,111,79,191,270,416,360,640
+thermos_0202,thermos,entrainement,thermous.mp4,202,118,104,254,364,360,640
+thermos_0207,thermos,entrainement,thermous.mp4,207,119,118,248,368,360,640
+thermos_0226,thermos,validation,thermous.mp4,226,132,137,282,373,360,640
+thermos_0230,thermos,validation,thermous.mp4,230,136,138,297,374,360,640
+thermos_0251,thermos,validation,thermous.mp4,251,151,117,293,336,360,640
+thermos_0260,thermos,validation,thermous.mp4,260,126,139,255,350,360,640
+thermos_0283,thermos,entrainement,thermous.mp4,283,139,158,282,362,360,640
+thermos_0284,thermos,entrainement,thermous.mp4,284,137,157,280,360,360,640
+thermos_0305,thermos,entrainement,thermous.mp4,305,118,115,253,334,360,640
+thermos_0324,thermos,entrainement,thermous.mp4,324,142,136,295,374,360,640
+thermos_0328,thermos,entrainement,thermous.mp4,328,146,143,306,381,360,640
+thermos_0339,thermos,entrainement,thermous.mp4,339,146,157,314,400,360,640
+thermos_0357,thermos,entrainement,thermous.mp4,357,91,142,225,394,360,640
+thermos_0371,thermos,entrainement,thermous.mp4,371,70,219,223,445,360,640
+thermos_0499,thermos,test,thermous.mp4,499,139,0,289,262,360,640
+thermos_0505,thermos,test,thermous.mp4,505,145,8,276,264,360,640
+thermos_0514,thermos,test,thermous.mp4,514,157,75,252,302,360,640
+thermos_0540,thermos,test,thermous.mp4,540,52,64,137,275,360,640
+thermos_0549,thermos,entrainement,thermous.mp4,549,78,78,180,279,360,640
+thermos_0555,thermos,entrainement,thermous.mp4,555,90,113,166,304,360,640
+thermos_0572,thermos,entrainement,thermous.mp4,572,139,114,206,296,360,640
+thermos_0590,thermos,entrainement,thermous.mp4,590,108,146,179,320,360,640
+thermos_0603,thermos,entrainement,thermous.mp4,603,174,139,251,324,360,640
+thermos_0617,thermos,entrainement,thermous.mp4,617,127,171,209,355,360,640
+thermos_0622,thermos,entrainement,thermous.mp4,622,131,166,220,355,360,640
+thermos_0637,thermos,entrainement,thermous.mp4,637,27,247,143,432,360,640
+thermos_0744,thermos,entrainement,thermous.mp4,744,21,260,352,361,360,640
+thermos_0765,thermos,entrainement,thermous.mp4,765,33,135,311,283,360,640
+thermos_0771,thermos,entrainement,thermous.mp4,771,38,114,304,284,360,640
+thermos_0786,thermos,entrainement,thermous.mp4,786,114,40,322,258,360,640
+thermos_0805,thermos,validation,thermous.mp4,805,117,0,248,231,360,640
+thermos_0812,thermos,validation,thermous.mp4,812,125,27,231,261,360,640
+thermos_0831,thermos,validation,thermous.mp4,831,93,80,222,342,360,640
+thermos_0851,thermos,validation,thermous.mp4,851,75,101,295,349,360,640
+thermos_0859,thermos,entrainement,thermous.mp4,859,79,141,310,387,360,640
+thermos_0866,thermos,entrainement,thermous.mp4,866,62,96,325,352,360,640
+thermos_0905,thermos,entrainement,thermous.mp4,905,55,238,360,375,360,640
+thermos_0909,thermos,entrainement,thermous.mp4,909,41,248,352,374,360,640
+thermos_1011,thermos,entrainement,thermous.mp4,1011,155,129,340,279,360,640
+thermos_1027,thermos,entrainement,thermous.mp4,1027,152,12,309,215,360,640
+thermos_1045,thermos,entrainement,thermous.mp4,1045,154,35,231,241,360,640
+thermos_1054,thermos,entrainement,thermous.mp4,1054,175,60,249,264,360,640
+thermos_1079,thermos,test,thermous.mp4,1079,194,103,336,290,360,640

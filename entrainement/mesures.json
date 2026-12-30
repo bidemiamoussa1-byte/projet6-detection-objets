@@ -1,0 +1,94 @@
+{
+  "modele": "D:\\TP IA\\application\\modeles\\nos_objets.onnx",
+  "robustesse": {
+    "aucune": {
+      "justes": 42,
+      "avec_erreur_de_classe": 0,
+      "total": 42
+    },
+    "sombre (luminosité x 0,4)": {
+      "justes": 42,
+      "avec_erreur_de_classe": 0,
+      "total": 42
+    },
+    "très clair (luminosité x 1,6)": {
+      "justes": 41,
+      "avec_erreur_de_classe": 0,
+      "total": 42
+    },
+    "flou (noyau 15 x 15)": {
+      "justes": 42,
+      "avec_erreur_de_classe": 0,
+      "total": 42
+    },
+    "bruit (écart-type 25)": {
+      "justes": 38,
+      "avec_erreur_de_classe": 1,
+      "total": 42
+    },
+    "rotation 45°": {
+      "justes": 33,
+      "avec_erreur_de_classe": 10,
+      "total": 42
+    },
+    "rotation 90°": {
+      "justes": 40,
+      "avec_erreur_de_classe": 1,
+      "total": 42
+    },
+    "objet deux fois plus loin": {
+      "justes": 41,
+      "avec_erreur_de_classe": 0,
+      "total": 42
+    },
+    "quart de l'objet caché": {
+      "justes": 41,
+      "avec_erreur_de_classe": 0,
+      "total": 42
+    },
+    "moitié de l'objet cachée": {
+      "justes": 20,
+      "avec_erreur_de_classe": 0,
+      "total": 42
+    }
+  },
+  "fps": {
+    "YOLO PyTorch": 40.99164276734783,
+    "YOLO ONNX": 67.75305988062419,
+    "YOLO ONNX + few-shot": 15.934396051850708
+  },
+  "few_shot": {
+    "precision_par_k": {
+      "1": 0.5862244897959183,
+      "3": 0.7749999999999999,
+      "5": 0.8443877551020407,
+      "10": 0.8928571428571429
+    },
+    "seuils": {
+      "0.6": {
+        "reconnus": 0.996938775510204,
+        "fausses_alertes": 0.6651020408163265
+      },
+      "0.65": {
+        "reconnus": 0.9790816326530613,
+        "fausses_alertes": 0.4286734693877551
+      },
+      "0.7": {
+        "reconnus": 0.9255102040816326,
+        "fausses_alertes": 0.24061224489795918
+      },
+      "0.75": {
+        "reconnus": 0.7923469387755102,
+        "fausses_alertes": 0.11826530612244898
+      },
+      "0.8": {
+        "reconnus": 0.5336734693877551,
+        "fausses_alertes": 0.033775510204081635
+      },
+      "0.85": {
+        "reconnus": 0.19744897959183674,
+        "fausses_alertes": 0.002857142857142857
+      }
+    }
+  }
+}

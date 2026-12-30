@@ -1,53 +1,89 @@
 # Projet 6 : détection et reconnaissance d'objets en temps réel
 
-YOLO localise les objets, puis un réseau MobileNet (few-shot learning) leur donne un nom.
-On peut ajouter un nouvel objet en direct, avec quelques images seulement.
-Le sujet complet est dans `IMG_2179.jpeg`.
+L'application reconnaît 6 objets sur une image ou devant une caméra : **casque, écouteurs, gourde, manette, souris, thermos**. On peut aussi lui apprendre un nouvel objet en quelques secondes.
 
-## Installation
+![L'application](rapport/figures/application.png)
 
-Python 3.12 est la version utilisée.
+## Par où commencer
+
+1. Lire **[GUIDE_DU_PROJET.docx](GUIDE_DU_PROJET.docx)** : il explique tout pas à pas, sans supposer que vous connaissez GitHub.
+2. Lire **[le rapport en PDF](rapport/rapport_projet6.pdf)** ou [en Word](rapport/rapport_projet6.docx).
+3. Essayer l'application (ci-dessous).
+
+## Lancer l'application (Windows)
+
+1. Installer [Python](https://www.python.org/downloads/) en cochant « Add python.exe to PATH ».
+2. Télécharger le projet : bouton vert **Code**, puis **Download ZIP**. Extraire le ZIP.
+3. Double-cliquer sur **`lancer_application.bat`**. La première fois, il installe les bibliothèques (Internet nécessaire).
+
+Sur Mac ou Linux :
 
 ```
 pip install -r requirements.txt
+python application/app.py
 ```
 
-## Lancer le prototype
+## Où se trouve quoi
+
+| Dossier ou fichier | Contenu |
+|---|---|
+| `GUIDE_DU_PROJET.docx` | Guide du groupe et liste des tâches |
+| `rapport/` | Rapport (Word et PDF) et ses figures |
+| `application/` | Application : `app.py` (fenêtre), `detecteur.py` (détection), `modeles/` (réseaux entraînés) |
+| `base_images/` | 348 images : `brutes`, `fond_noir`, `masques`, et les cadres dans `annotations.csv` |
+| `scripts/` | `preparer_base.py` (images et fond noir), `entrainer_yolo.py` (entraînement), `evaluer.py` (mesures) |
+| `entrainement/` | Courbes, matrices de confusion, scores et modèle entraîné |
+
+## Résultats sur les 42 images de test
+
+| Images | Précision | Rappel | mAP50 | mAP50-95 |
+|---|---|---|---|---|
+| Brutes | 97,6 % | 99,6 % | 100 % | 89,4 % |
+| Fond noir | 97,2 % | 98,4 % | 99,5 % | 99,2 % |
+
+Vitesse sur un processeur i7-8850H, sans carte graphique : 24,5 images par seconde (15,5 avec un objet ajouté).
+
+**À savoir :** les images de test viennent des mêmes vidéos que celles d'entraînement. Dans un autre lieu, les scores seront sans doute plus bas.
+
+## Reste à faire
+
+- [ ] Essayer l'application avec une vraie webcam, puis avec DroidCam
+- [ ] La tester dans un autre lieu et avec plusieurs objets à la fois
+- [ ] Remplir la page de garde du rapport et relire le rapport ensemble
+- [ ] Préparer la présentation
+
+Le détail de chaque tâche est dans le guide.
+
+## Refaire l'entraînement (facultatif)
+
+Le modèle est déjà entraîné. Pour recommencer (environ 2 h sans carte graphique) :
 
 ```
-python prototype_final.py
+python scripts/entrainer_yolo.py
+python scripts/evaluer.py
 ```
 
-- **N** : enregistrer un nouvel objet, placé au centre (son nom se tape dans le terminal)
-- **ECHAP** : quitter
+`entrainer_yolo.py` remplace les résultats du dossier `entrainement/`. L'application continue d'utiliser `application/modeles/nos_objets.onnx`.
 
-Le programme demande quelle caméra utiliser. Pour un téléphone en WiFi : installer
-l'application DroidCam, se mettre sur le même réseau WiFi que le PC, puis taper
-l'adresse IP affichée sur le téléphone.
+`preparer_base.py` a besoin des 7 vidéos d'origine. Elles ne sont pas dans le dépôt : il faut les demander au membre qui les a filmées.
 
-## Les photos
+## Premier prototype
 
-Les photos ne sont pas dans ce dépôt. Le prototype démarre sans elles, mais ne connaît
-alors aucun objet : en ajouter avec **N**, ou prendre des photos avec `capture_dataset.py`.
-`augmentation.py`, `fewshot_test.py` et `fewshot_live.py` ont besoin du dossier `dataset/`.
-
-## Les fichiers
+Les fichiers Python placés à la racine sont la première version du projet, faite par REEVEHM. L'application actuelle en reprend l'idée : YOLO localise les objets et MobileNet compare les objets ajoutés.
 
 | Fichier | Rôle |
 |---|---|
 | `prototype_final.py` | Prototype : YOLO + few-shot |
-| `capture_dataset.py` | Prendre des photos : `python capture_dataset.py tasse` (ajouter `test` pour la série de test) |
+| `capture_dataset.py` | Prendre des photos : `python capture_dataset.py tasse` |
 | `importer_photos.py` | Importer des photos du téléphone |
 | `extraire_images_video.py` | Extraire des photos d'une vidéo |
-| `augmentation.py` | Créer des variantes des photos dans `dataset_aug/` |
-| `fewshot_test.py` | Mesurer la précision du few-shot (il faut au moins 2 objets) |
-| `fewshot_live.py` | Première version : few-shot seul |
-| `detection_yolo_cameras.py` | Première version : YOLO seul |
-| `outils_cameras.py` | Choix de la caméra, utilisé par les autres scripts |
+| `augmentation.py` | Créer des variantes des photos |
+| `fewshot_test.py`, `fewshot_live.py` | Essais du few-shot seul |
+| `detection_yolo_cameras.py` | Essai de YOLO seul |
+| `outils_cameras.py` | Choix de la caméra |
 
-## Reste à faire
+Le sujet complet est dans `IMG_2179.jpeg`.
 
-- [ ] Refaire les photos de la bouteille et ajouter 3 ou 4 objets (30 à 40 photos variées chacun)
-- [ ] Faire une série de photos séparée dans `test/`
-- [ ] Comparer les résultats avec et sans augmentation
-- [ ] Évaluer la précision, les FPS et la robustesse
+## Outils et sources
+
+Ultralytics YOLOv8, PyTorch, ONNX Runtime, OpenCV, rembg (IS-Net), MobileNetV3. Claude (assistant IA) a aidé à l'écriture du code, aux mesures et à la rédaction. La bibliographie complète est dans le rapport.
