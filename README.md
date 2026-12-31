@@ -7,6 +7,8 @@ L'application reconnaît 6 objets sur une image ou devant une caméra : **casque
 ## Par où commencer
 
 1. Lire **[GUIDE_DU_PROJET.docx](GUIDE_DU_PROJET.docx)** : il explique tout pas à pas, sans supposer que vous connaissez GitHub.
+
+   Tout le monde peut consulter et télécharger ce projet. Seul le propriétaire de la page peut le modifier.
 2. Pour comprendre comment tout a été fait et le refaire chez soi avec ses propres objets : **[TUTORIEL_REFAIRE_LE_PROJET.docx](TUTORIEL_REFAIRE_LE_PROJET.docx)**, écrit pour les débutants.
 3. Lire **[le rapport en PDF](rapport/rapport_projet6.pdf)** ou [en Word](rapport/rapport_projet6.docx).
 4. Essayer l'application (ci-dessous).
@@ -49,7 +51,7 @@ Vitesse sur un processeur i7-8850H, sans carte graphique : 24,5 images par secon
 
 ## Reste à faire
 
-- [ ] Essayer l'application avec une vraie webcam, puis avec DroidCam
+- [ ] Noter les résultats de la webcam dans le tableau du guide, puis essayer DroidCam
 - [ ] La tester dans un autre lieu et avec plusieurs objets à la fois
 - [ ] Remplir la page de garde du rapport et relire le rapport ensemble
 - [ ] Préparer la présentation
